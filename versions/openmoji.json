@@ -1,10 +1,10 @@
 {
-  "ref": "3e01de523ddefe9c5e46a7765b15efef04bf9002",
+  "ref": "5acb7f049c45c57a98449122d470de9f09bb6794",
   "fonts": {
     "openmoji": {
       "emoji_version": "18.0",
       "coverage_pct": 100,
-      "updated": "2026-11-09"
+      "updated": "2026-11-23"
     }
   }
 }
